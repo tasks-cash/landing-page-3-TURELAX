@@ -1,0 +1,93 @@
+[
+  {
+    "key": "logo-design",
+    "title": "Logo design project",
+    "startDaysAgo": 26,
+    "messages": [
+      { "from": "client", "day": 0, "time": "09:12", "text": "Hello! We're launching our new company next quarter and we need a professional logo. We'd also like guidance on the overall visual direction." },
+      { "from": "designer", "day": 0, "time": "11:40", "text": "Hello, thanks for reaching out — happy to help. Could you tell me more about your brand: the industry, your target audience, and any colors or styles you already have in mind? If you have reference logos you like, feel free to describe them." },
+      { "from": "client", "day": 1, "time": "10:05", "text": "Of course. We're in the logistics field, targeting business clients. For colors we're thinking deep navy blue with a touch of gold — modern, minimal, and no cartoon mascots. We'd like three initial concepts to choose from." },
+      { "from": "designer", "day": 1, "time": "12:30", "text": "Perfect, that gives me a clear direction. I'll prepare three concepts: a monogram mark, a wordmark, and a hybrid symbol. Expect the first presentation within three working days." },
+      { "from": "designer", "day": 3, "time": "15:20", "text": "The first three concepts are ready. Concept A is a geometric monogram built from the letters of your name, Concept B is a clean modern wordmark with a custom letterform, and Concept C pairs a minimal symbol with the wordmark. I kept the navy and gold palette consistent across all three." },
+      { "from": "client", "day": 4, "time": "11:15", "text": "Thanks — the team reviewed them. We like Concept B the most. Could you make the font slightly bolder and warm up the gold so it feels more premium? The current gold reads a little green on our screens." },
+      { "from": "designer", "day": 4, "time": "14:05", "text": "Absolutely. I'll adjust the weight of the typeface and shift the gold toward a warmer tone. I'll also prepare the logo in a few lockups so you can see it stacked and horizontal." },
+      { "from": "designer", "day": 6, "time": "14:00", "text": "The revised Concept B is ready — bolder typography, warmer gold, and three lockups (horizontal, stacked, and icon-only). Let me know if the balance feels right now." },
+      { "from": "client", "day": 7, "time": "09:40", "text": "This looks great, we approve it. Please send the final files in vector format plus PNG, and a monochrome white version for dark backgrounds." },
+      { "from": "designer", "day": 8, "time": "16:25", "text": "Wonderful! The final package includes SVG and AI source files, high-resolution PNGs, and the monochrome white and navy versions. I also added a one-page mini-guide with clear space, minimum sizes, and color values." },
+      { "from": "client", "day": 9, "time": "10:10", "text": "Everything received, thank you for the smooth work and the quick responses. We'll definitely come back for the rest of the brand materials, and we'll recommend you to our partners." }
+    ]
+  },
+  {
+    "key": "social-media",
+    "title": "Social media posts design",
+    "startDaysAgo": 19,
+    "messages": [
+      { "from": "client", "day": 0, "time": "10:25", "text": "Hi! We're launching a new product line next month and we need a set of social media posts for Instagram and Facebook. Around twelve posts, plus story designs." },
+      { "from": "designer", "day": 0, "time": "12:50", "text": "Hello! Great project. What tone should the designs carry — bold and energetic, or clean and elegant? And should I follow the colors from your existing brand identity?" },
+      { "from": "client", "day": 0, "time": "15:18", "text": "Clean and elegant, with a modern feel. Yes, use our brand colors — navy, off-white, and the warm gold accent. The campaign is about our new smart-home line, so lifestyle imagery works better than plain product shots." },
+      { "from": "designer", "day": 1, "time": "09:55", "text": "Understood. I'll build a flexible template set: three layout styles for product posts, two for lifestyle posts, and matching story frames. That way the feed stays consistent while each post feels fresh." },
+      { "from": "client", "day": 2, "time": "11:30", "text": "That sounds right. One note — please keep the text areas generous, we'll be translating the captions to two languages and don't want the layouts to feel crowded." },
+      { "from": "designer", "day": 3, "time": "14:45", "text": "Noted — I've expanded the text zones and added a bilingual variant of each template. The first six posts are ready for your review." },
+      { "from": "client", "day": 4, "time": "10:05", "text": "Reviewed them, they look lovely. Small tweak: can the call-to-action button stand out a bit more on the story frames? It blends into the background on some designs." },
+      { "from": "designer", "day": 4, "time": "13:20", "text": "Of course — I'll add a soft shadow behind the call-to-action and increase the contrast against the darker backgrounds. Updated frames will be with you shortly." },
+      { "from": "designer", "day": 5, "time": "16:10", "text": "All twelve posts and the story frames are now final, with the updated call-to-action styling. I've also included the editable source files so your team can swap text for the second language." },
+      { "from": "client", "day": 6, "time": "09:25", "text": "Perfect, the marketing team already started scheduling them. Great work — we'd like to book you for the next month's content as well." }
+    ]
+  },
+  {
+    "key": "brand-identity",
+    "title": "Full brand identity design",
+    "startDaysAgo": 34,
+    "messages": [
+      { "from": "client", "day": 0, "time": "08:55", "text": "Good morning. Our company is expanding and we feel our current look no longer matches who we are. We're considering a complete brand identity refresh — logo, colors, typography, and brand guidelines." },
+      { "from": "designer", "day": 0, "time": "10:30", "text": "Good morning! A full identity refresh is a big step — exciting. Typically the process covers discovery, moodboards, the logo system, color and typography palettes, and a brand guidelines document. It takes around four to five weeks with your feedback at each stage." },
+      { "from": "client", "day": 0, "time": "13:15", "text": "That timeline works. We'll also need packaging design for two of our products — can that be included in the guidelines so our manufacturers follow it consistently?" },
+      { "from": "designer", "day": 1, "time": "09:40", "text": "Yes — I'll add packaging application examples to the guidelines. Let's start with the discovery: could you share three words that describe your brand personality, and two brands (any industry) whose identity you admire?" },
+      { "from": "client", "day": 2, "time": "11:05", "text": "Our three words: trustworthy, modern, human. As for references, we admire the clarity of Stripe's identity and the warmth of Aesop's — if that helps imagine the balance we want." },
+      { "from": "designer", "day": 3, "time": "15:50", "text": "Very helpful. I've prepared three moodboard directions: 'Quiet Confidence' (minimal, editorial), 'Warm Precision' (clean with rich textures), and 'Human Tech' (modern with organic touches). Each includes color and type explorations." },
+      { "from": "client", "day": 4, "time": "10:20", "text": "We reviewed the moodboards together with the founders. Direction two — Warm Precision — feels exactly like us. Could the palette lean slightly deeper? The current beige feels a touch light for packaging." },
+      { "from": "designer", "day": 6, "time": "14:35", "text": "Great choice. I'll deepen the neutrals and strengthen the contrast for packaging. The mid-stage presentation is ready: logo system, the full palette with print values, and the primary typography pairing." },
+      { "from": "client", "day": 8, "time": "09:50", "text": "The mid-review looks strong. Only one change: the secondary font for the Arabic materials seems inconsistent with the Latin one — can you propose a better match?" },
+      { "from": "designer", "day": 9, "time": "13:05", "text": "Good catch — I'll pair the Latin typeface with an Arabic companion from the same superfamily so the bilingual materials stay harmonious. I'll include the comparison in the next delivery." },
+      { "from": "designer", "day": 12, "time": "16:40", "text": "The final brand guidelines document is ready — 48 pages covering logo usage, color, typography (Latin and Arabic), imagery style, stationery, and the two packaging applications." },
+      { "from": "client", "day": 13, "time": "11:25", "text": "Outstanding work, thank you! We'll share it with the manufacturing partners this week. Can we schedule a call about rolling this out across our branches?" }
+    ]
+  },
+  {
+    "key": "website-ui",
+    "title": "Website UI design",
+    "startDaysAgo": 15,
+    "messages": [
+      { "from": "client", "day": 0, "time": "11:10", "text": "Hello, we need a website design for our services — a landing page plus a small client dashboard. Can you help with the UI and the developer handoff?" },
+      { "from": "designer", "day": 0, "time": "13:25", "text": "Hello! Absolutely. To scope it properly: how many pages does the landing page include, do you have any reference websites whose feel you like, and who will be building it — your own developers?" },
+      { "from": "client", "day": 0, "time": "16:00", "text": "Landing page is one long page (hero, services, pricing, testimonials, contact). For references, we like the calm, spacious feel of Linear's website. Our own developers will build it in React, so they'll need clean specs." },
+      { "from": "designer", "day": 1, "time": "10:15", "text": "Clear. I'll start with wireframes for the landing page and the four dashboard screens (overview, projects, invoices, settings), then move to high-fidelity designs after your feedback." },
+      { "from": "designer", "day": 3, "time": "14:50", "text": "The wireframes are ready — one long landing page flow and the four dashboard screens. I kept the pricing section modular so you can add tiers later without redesigning." },
+      { "from": "client", "day": 4, "time": "09:35", "text": "The wireframes look good overall. One request on the pricing section — could each plan have a short 'best for' line? Our customers hesitate when they can't tell the difference quickly." },
+      { "from": "designer", "day": 4, "time": "12:10", "text": "Good idea — I'll add a 'best for' line under each plan title and a comparison row at the bottom. I'll fold this into the high-fidelity designs." },
+      { "from": "designer", "day": 7, "time": "15:35", "text": "The high-fidelity desktop designs are ready, including the updated pricing section. I used the navy and gold from your brand, with generous spacing to keep the calm feel you liked." },
+      { "from": "client", "day": 8, "time": "10:45", "text": "Desktop looks great and matches our brand. The mobile dashboard feels a little tight on the invoices screen — can the table breathe more?" },
+      { "from": "designer", "day": 8, "time": "14:20", "text": "Yes — on mobile I'll switch the invoices table to stacked cards so every field is readable without horizontal scrolling. Updated mobile screens are on the way." },
+      { "from": "designer", "day": 10, "time": "13:00", "text": "All screens are final, and I've prepared the developer handoff: spacing and type scales, component states, export assets, and a short walkthrough of the dashboard interactions." },
+      { "from": "client", "day": 11, "time": "09:15", "text": "Our developers confirmed they have everything they need. Thank you — the process was very organized. We'll reach out for the landing page A/B variants after launch." }
+    ]
+  },
+  {
+    "key": "ads-creative",
+    "title": "Advertisement creatives design",
+    "startDaysAgo": 8,
+    "messages": [
+      { "from": "client", "day": 0, "time": "09:30", "text": "Hi! We're running a sale campaign in two weeks and need ad creatives — static images for Meta and Google Display, in several sizes." },
+      { "from": "designer", "day": 0, "time": "11:05", "text": "Hi! Happy to help. What's the tone of the campaign — bold and urgent, or elegant and restrained? And roughly how many sizes do you need? The usual set is four: square, story, leaderboard, and skyscraper." },
+      { "from": "client", "day": 0, "time": "13:40", "text": "Bold but not loud — we don't want it to look like a discount store. Those four sizes are exactly what we need, and please include both English and Arabic versions." },
+      { "from": "designer", "day": 1, "time": "15:00", "text": "Understood — bold typography, strong contrast, but keeping the premium feel of your brand. I'll design one master concept first, then adapt it across the four sizes and both languages." },
+      { "from": "designer", "day": 3, "time": "12:25", "text": "The first set is ready for review — the master concept with the sale message, adapted to all four sizes. The Arabic versions are laid out right-to-left with the type hierarchy mirrored." },
+      { "from": "client", "day": 3, "time": "16:15", "text": "Nice work. Two tweaks: the call-to-action could be more prominent, and our logo should sit slightly larger in the corner — on mobile placements it nearly disappears." },
+      { "from": "designer", "day": 4, "time": "10:40", "text": "Both easy fixes — I'll strengthen the call-to-action with a solid button treatment and bump the logo size with a clear-space rule so it stays legible on small placements." },
+      { "from": "designer", "day": 5, "time": "14:55", "text": "The revised creatives are ready, plus two extra sizes for the newsletter header and the retargeting banners you mentioned last call. Everything is exported in the correct formats and resolutions." },
+      { "from": "client", "day": 6, "time": "09:20", "text": "Approved! The ads went live yesterday and the click-through rate is already above our last campaign. Thanks for the quick turnaround." },
+      { "from": "designer", "day": 6, "time": "11:00", "text": "That's great to hear — congratulations! If you'd like, once the campaign ends we can review the performance together and plan the next round of variations." }
+    ]
+  }
+]
+

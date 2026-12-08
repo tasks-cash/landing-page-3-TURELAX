@@ -1,0 +1,83 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next
+/out
+
+# production
+/build
+
+# env files (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# misc
+.DS_Store
+*.pem
+uploads/
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Database backups (kept outside Git — see scripts/export-database.sh)
+backups/
+*.bson
+
+# Dependencies and build
+node_modules/
+.next/
+.turbo/
+.pnpm-store/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private data and backups
+uploads/
+backups/
+*.bson
+*.log
+
+# System
+.DS_Store
+Thumbs.db
+
+# Local and private files
+/pdf files/
+/uploads/
+/backups/
+/node_modules/
+/.next/
+/.pnpm-store/
+/.turbo/
+*.tsbuildinfo
+*.bson
+*.log
+
+# TURELAX - Legacy files
+/pdf files/
+/public/images/ready-made-stores/
+/public/images/portfolio/
+/public/sim-media/
+/public/teachers/
+/public/gallery/
+/node_modules/
+/.next/
+/uploads/
+/public/uploads/
+/backups/
+*.tsbuildinfo
+*.bson
+*.log

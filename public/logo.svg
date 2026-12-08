@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" role="img" aria-label="TURELAX">
+  <rect width="80" height="80" rx="4" fill="#171717"/>
+  <rect x="7" y="7" width="66" height="66" rx="2" fill="none" stroke="#BFA17B" stroke-width="1.5"/>
+  <text x="40" y="55" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="500" fill="#F8F7F4">T</text>
+  <text x="100" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="10" fill="#171717">TURELAX</text>
+</svg>

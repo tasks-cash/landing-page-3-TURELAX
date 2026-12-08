@@ -1,0 +1,49 @@
+{
+  "name": "turelax-website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3006",
+    "build": "next build",
+    "start": "next start -p 3006",
+    "lint": "next lint",
+    "seed:admin": "node scripts/seed-admin.mjs",
+    "seed:catalog": "node scripts/seed-turelax-catalog.mjs",
+    "seed:superadmin": "node scripts/create-super-admin.mjs",
+    "seed:client": "node scripts/seed-client.mjs",
+    "seed:chats": "node scripts/chat-scenarios.mjs",
+    "seed:business": "node scripts/seed-business-activity.mjs",
+    "seed:customers": "node scripts/seed-customer-expansion.mjs",
+    "seed:team": "node scripts/seed-team.mjs",
+    "seed:contacts": "node scripts/seed-contact-inbox.mjs",
+    "emails:normalize": "node scripts/normalize-sim-emails.mjs",
+    "test:finance": "node scripts/test-financial-allocation.mjs",
+    "seed:stores": "node scripts/seed-ready-made-stores.mjs",
+    "generate:images": "python3 scripts/generate-all-project-images.py",
+    "generate:portfolio-images": "python3 scripts/generate-portfolio-premium-images.py",
+    "download:store-images": "python3 scripts/download-ready-made-store-images.py"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "framer-motion": "latest",
+    "ioredis": "^5.11.1",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^1.17.0",
+    "mongoose": "^9.6.3",
+    "next": "latest",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/bcryptjs": "^3.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "latest",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

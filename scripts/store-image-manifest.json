@@ -1,0 +1,1997 @@
+{
+  "real-estate": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 106399,
+        "screenshot-1.jpg": 1571460,
+        "screenshot-2.jpg": 259588,
+        "screenshot-3.jpg": 271743,
+        "screenshot-4.jpg": 259950
+      },
+      "v1": {
+        "cover.jpg": 1396122,
+        "screenshot-1.jpg": 2219024,
+        "screenshot-2.jpg": 323780,
+        "screenshot-3.jpg": 280229,
+        "screenshot-4.jpg": 1029599
+      },
+      "v2": {
+        "cover.jpg": 280222,
+        "screenshot-1.jpg": 259591,
+        "screenshot-2.jpg": 1571468,
+        "screenshot-3.jpg": 2102587,
+        "screenshot-4.jpg": 273222
+      },
+      "v3": {
+        "cover.jpg": 106399,
+        "screenshot-1.jpg": 1571460,
+        "screenshot-2.jpg": 259588,
+        "screenshot-3.jpg": 271743,
+        "screenshot-4.jpg": 259950
+      },
+      "v4": {
+        "cover.jpg": 1396122,
+        "screenshot-1.jpg": 2219024,
+        "screenshot-2.jpg": 323780,
+        "screenshot-3.jpg": 280229,
+        "screenshot-4.jpg": 1029599
+      },
+      "v5": {
+        "cover.jpg": 280222,
+        "screenshot-1.jpg": 259591,
+        "screenshot-2.jpg": 1571468,
+        "screenshot-3.jpg": 2102587,
+        "screenshot-4.jpg": 273222
+      },
+      "v6": {
+        "cover.jpg": 106399,
+        "screenshot-1.jpg": 1571460,
+        "screenshot-2.jpg": 259588,
+        "screenshot-3.jpg": 271743,
+        "screenshot-4.jpg": 259950
+      },
+      "v7": {
+        "cover.jpg": 1396122,
+        "screenshot-1.jpg": 2219024,
+        "screenshot-2.jpg": 323780,
+        "screenshot-3.jpg": 280229,
+        "screenshot-4.jpg": 1029599
+      }
+    }
+  },
+  "architecture": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 1109541,
+        "screenshot-1.jpg": 316376,
+        "screenshot-2.jpg": 323705,
+        "screenshot-3.jpg": 1029600,
+        "screenshot-4.jpg": 323775
+      },
+      "v1": {
+        "cover.jpg": 106399,
+        "screenshot-1.jpg": 1571460,
+        "screenshot-2.jpg": 259950,
+        "screenshot-3.jpg": 271743,
+        "screenshot-4.jpg": 280222
+      },
+      "v2": {
+        "cover.jpg": 1396122,
+        "screenshot-1.jpg": 2219024,
+        "screenshot-2.jpg": 323780,
+        "screenshot-3.jpg": 259588,
+        "screenshot-4.jpg": 1029599
+      },
+      "v3": {
+        "cover.jpg": 1109541,
+        "screenshot-1.jpg": 316376,
+        "screenshot-2.jpg": 323705,
+        "screenshot-3.jpg": 1029600,
+        "screenshot-4.jpg": 323775
+      },
+      "v4": {
+        "cover.jpg": 106399,
+        "screenshot-1.jpg": 1571460,
+        "screenshot-2.jpg": 259950,
+        "screenshot-3.jpg": 271743,
+        "screenshot-4.jpg": 280222
+      },
+      "v5": {
+        "cover.jpg": 1396122,
+        "screenshot-1.jpg": 2219024,
+        "screenshot-2.jpg": 323780,
+        "screenshot-3.jpg": 259588,
+        "screenshot-4.jpg": 1029599
+      },
+      "v6": {
+        "cover.jpg": 1109541,
+        "screenshot-1.jpg": 316376,
+        "screenshot-2.jpg": 323705,
+        "screenshot-3.jpg": 1029600,
+        "screenshot-4.jpg": 323775
+      },
+      "v7": {
+        "cover.jpg": 106399,
+        "screenshot-1.jpg": 1571460,
+        "screenshot-2.jpg": 259950,
+        "screenshot-3.jpg": 271743,
+        "screenshot-4.jpg": 280222
+      }
+    }
+  },
+  "interior": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 1571468,
+        "screenshot-1.jpg": 2102587,
+        "screenshot-2.jpg": 3184292,
+        "screenshot-3.jpg": 3184293,
+        "screenshot-4.jpg": 3184465
+      },
+      "v1": {
+        "cover.jpg": 3184296,
+        "screenshot-1.jpg": 3183150,
+        "screenshot-2.jpg": 3184639,
+        "screenshot-3.jpg": 276724
+      },
+      "v2": {
+        "cover.jpg": 276551,
+        "screenshot-1.jpg": 1571453,
+        "screenshot-2.jpg": 2102593,
+        "screenshot-3.jpg": 3184360,
+        "screenshot-4.jpg": 3182812
+      },
+      "v3": {
+        "cover.jpg": 1571468,
+        "screenshot-1.jpg": 2102587,
+        "screenshot-2.jpg": 3184292,
+        "screenshot-3.jpg": 3184293,
+        "screenshot-4.jpg": 3184465
+      },
+      "v4": {
+        "cover.jpg": 3184296,
+        "screenshot-1.jpg": 3183150,
+        "screenshot-2.jpg": 3184639,
+        "screenshot-3.jpg": 276724
+      },
+      "v5": {
+        "cover.jpg": 276551,
+        "screenshot-1.jpg": 1571453,
+        "screenshot-2.jpg": 2102593,
+        "screenshot-3.jpg": 3184360,
+        "screenshot-4.jpg": 3182812
+      },
+      "v6": {
+        "cover.jpg": 1571468,
+        "screenshot-1.jpg": 2102587,
+        "screenshot-2.jpg": 3184292,
+        "screenshot-3.jpg": 3184293,
+        "screenshot-4.jpg": 3184465
+      },
+      "v7": {
+        "cover.jpg": 3184296,
+        "screenshot-1.jpg": 3183150,
+        "screenshot-2.jpg": 3184639,
+        "screenshot-3.jpg": 276724
+      }
+    }
+  },
+  "construction": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {},
+      "v1": {
+        "cover.jpg": 213812,
+        "screenshot-1.jpg": 324861,
+        "screenshot-2.jpg": 1109541,
+        "screenshot-3.jpg": 316376,
+        "screenshot-4.jpg": 323705
+      },
+      "v2": {
+        "screenshot-4.jpg": 213812
+      },
+      "v3": {},
+      "v4": {
+        "cover.jpg": 213812,
+        "screenshot-1.jpg": 324861,
+        "screenshot-2.jpg": 1109541,
+        "screenshot-3.jpg": 316376,
+        "screenshot-4.jpg": 323705
+      },
+      "v5": {
+        "screenshot-4.jpg": 213812
+      },
+      "v6": {},
+      "v7": {
+        "cover.jpg": 213812,
+        "screenshot-1.jpg": 324861,
+        "screenshot-2.jpg": 1109541,
+        "screenshot-3.jpg": 316376,
+        "screenshot-4.jpg": 323705
+      }
+    }
+  },
+  "travel": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 338504,
+        "screenshot-1.jpg": 271624,
+        "screenshot-2.jpg": 261181,
+        "screenshot-3.jpg": 261105,
+        "screenshot-4.jpg": 250692
+      },
+      "v1": {
+        "cover.jpg": 271619,
+        "screenshot-1.jpg": 263173,
+        "screenshot-2.jpg": 261102,
+        "screenshot-3.jpg": 189296,
+        "screenshot-4.jpg": 338504
+      },
+      "v2": {
+        "cover.jpg": 271624,
+        "screenshot-1.jpg": 261181,
+        "screenshot-2.jpg": 250692,
+        "screenshot-3.jpg": 263173,
+        "screenshot-4.jpg": 261105
+      },
+      "v3": {
+        "cover.jpg": 338504,
+        "screenshot-1.jpg": 271624,
+        "screenshot-2.jpg": 261181,
+        "screenshot-3.jpg": 261105,
+        "screenshot-4.jpg": 250692
+      },
+      "v4": {
+        "cover.jpg": 271619,
+        "screenshot-1.jpg": 263173,
+        "screenshot-2.jpg": 261102,
+        "screenshot-3.jpg": 189296,
+        "screenshot-4.jpg": 338504
+      },
+      "v5": {
+        "cover.jpg": 271624,
+        "screenshot-1.jpg": 261181,
+        "screenshot-2.jpg": 250692,
+        "screenshot-3.jpg": 263173,
+        "screenshot-4.jpg": 261105
+      },
+      "v6": {
+        "cover.jpg": 338504,
+        "screenshot-1.jpg": 271624,
+        "screenshot-2.jpg": 261181,
+        "screenshot-3.jpg": 261105,
+        "screenshot-4.jpg": 250692
+      },
+      "v7": {
+        "cover.jpg": 271619,
+        "screenshot-1.jpg": 263173,
+        "screenshot-2.jpg": 261102,
+        "screenshot-3.jpg": 189296,
+        "screenshot-4.jpg": 338504
+      }
+    }
+  },
+  "restaurant": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 262978,
+        "screenshot-1.jpg": 941861,
+        "screenshot-2.jpg": 1267320,
+        "screenshot-3.jpg": 260922,
+        "screenshot-4.jpg": 958545
+      },
+      "v1": {
+        "cover.jpg": 941864,
+        "screenshot-1.jpg": 67468,
+        "screenshot-2.jpg": 696218,
+        "screenshot-3.jpg": 1267320,
+        "screenshot-4.jpg": 262978
+      },
+      "v2": {
+        "cover.jpg": 941861,
+        "screenshot-1.jpg": 260922,
+        "screenshot-2.jpg": 958545,
+        "screenshot-3.jpg": 696218,
+        "screenshot-4.jpg": 67468
+      },
+      "v3": {
+        "cover.jpg": 262978,
+        "screenshot-1.jpg": 941861,
+        "screenshot-2.jpg": 1267320,
+        "screenshot-3.jpg": 260922,
+        "screenshot-4.jpg": 958545
+      },
+      "v4": {
+        "cover.jpg": 941864,
+        "screenshot-1.jpg": 67468,
+        "screenshot-2.jpg": 696218,
+        "screenshot-3.jpg": 1267320,
+        "screenshot-4.jpg": 262978
+      },
+      "v5": {
+        "cover.jpg": 941861,
+        "screenshot-1.jpg": 260922,
+        "screenshot-2.jpg": 958545,
+        "screenshot-3.jpg": 696218,
+        "screenshot-4.jpg": 67468
+      },
+      "v6": {
+        "cover.jpg": 262978,
+        "screenshot-1.jpg": 941861,
+        "screenshot-2.jpg": 1267320,
+        "screenshot-3.jpg": 260922,
+        "screenshot-4.jpg": 958545
+      },
+      "v7": {
+        "cover.jpg": 941864,
+        "screenshot-1.jpg": 67468,
+        "screenshot-2.jpg": 696218,
+        "screenshot-3.jpg": 1267320,
+        "screenshot-4.jpg": 262978
+      }
+    }
+  },
+  "food": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 958545,
+        "screenshot-1.jpg": 941861,
+        "screenshot-2.jpg": 67468,
+        "screenshot-3.jpg": 696218,
+        "screenshot-4.jpg": 262978
+      },
+      "v1": {
+        "cover.jpg": 1267320,
+        "screenshot-1.jpg": 260922,
+        "screenshot-2.jpg": 941864,
+        "screenshot-3.jpg": 1640777,
+        "screenshot-4.jpg": 958545
+      },
+      "v2": {
+        "cover.jpg": 67468,
+        "screenshot-1.jpg": 696218,
+        "screenshot-2.jpg": 941861,
+        "screenshot-3.jpg": 262978,
+        "screenshot-4.jpg": 1267320
+      },
+      "v3": {
+        "cover.jpg": 958545,
+        "screenshot-1.jpg": 941861,
+        "screenshot-2.jpg": 67468,
+        "screenshot-3.jpg": 696218,
+        "screenshot-4.jpg": 262978
+      },
+      "v4": {
+        "cover.jpg": 1267320,
+        "screenshot-1.jpg": 260922,
+        "screenshot-2.jpg": 941864,
+        "screenshot-3.jpg": 1640777,
+        "screenshot-4.jpg": 958545
+      },
+      "v5": {
+        "cover.jpg": 67468,
+        "screenshot-1.jpg": 696218,
+        "screenshot-2.jpg": 941861,
+        "screenshot-3.jpg": 262978,
+        "screenshot-4.jpg": 1267320
+      },
+      "v6": {
+        "cover.jpg": 958545,
+        "screenshot-1.jpg": 941861,
+        "screenshot-2.jpg": 67468,
+        "screenshot-3.jpg": 696218,
+        "screenshot-4.jpg": 262978
+      },
+      "v7": {
+        "cover.jpg": 1267320,
+        "screenshot-1.jpg": 260922,
+        "screenshot-2.jpg": 941864,
+        "screenshot-3.jpg": 1640777,
+        "screenshot-4.jpg": 958545
+      }
+    }
+  },
+  "fashion": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 1181396,
+        "screenshot-1.jpg": 994517,
+        "screenshot-2.jpg": 1926769,
+        "screenshot-3.jpg": 2983468,
+        "screenshot-4.jpg": 1536619
+      },
+      "v1": {
+        "cover.jpg": 1462637,
+        "screenshot-1.jpg": 985584,
+        "screenshot-2.jpg": 994523,
+        "screenshot-3.jpg": 1040945,
+        "screenshot-4.jpg": 1181396
+      },
+      "v2": {
+        "cover.jpg": 1926769,
+        "screenshot-1.jpg": 2983468,
+        "screenshot-2.jpg": 1536619,
+        "screenshot-3.jpg": 994517,
+        "screenshot-4.jpg": 1462637
+      },
+      "v3": {
+        "cover.jpg": 1181396,
+        "screenshot-1.jpg": 994517,
+        "screenshot-2.jpg": 1926769,
+        "screenshot-3.jpg": 2983468,
+        "screenshot-4.jpg": 1536619
+      },
+      "v4": {
+        "cover.jpg": 1462637,
+        "screenshot-1.jpg": 985584,
+        "screenshot-2.jpg": 994523,
+        "screenshot-3.jpg": 1040945,
+        "screenshot-4.jpg": 1181396
+      },
+      "v5": {
+        "cover.jpg": 1926769,
+        "screenshot-1.jpg": 2983468,
+        "screenshot-2.jpg": 1536619,
+        "screenshot-3.jpg": 994517,
+        "screenshot-4.jpg": 1462637
+      },
+      "v6": {
+        "cover.jpg": 1181396,
+        "screenshot-1.jpg": 994517,
+        "screenshot-2.jpg": 1926769,
+        "screenshot-3.jpg": 2983468,
+        "screenshot-4.jpg": 1536619
+      },
+      "v7": {
+        "cover.jpg": 1462637,
+        "screenshot-1.jpg": 985584,
+        "screenshot-2.jpg": 994523,
+        "screenshot-3.jpg": 1040945,
+        "screenshot-4.jpg": 1181396
+      }
+    }
+  },
+  "beauty": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 3373736,
+        "screenshot-1.jpg": 3992202,
+        "screenshot-2.jpg": 256736,
+        "screenshot-4.jpg": 3992212
+      },
+      "v1": {
+        "cover.jpg": 4046316,
+        "screenshot-1.jpg": 3373736,
+        "screenshot-2.jpg": 256736,
+        "screenshot-4.jpg": 3992202
+      },
+      "v2": {
+        "cover.jpg": 4046316,
+        "screenshot-1.jpg": 3373736,
+        "screenshot-2.jpg": 3992212,
+        "screenshot-3.jpg": 256736
+      },
+      "v3": {
+        "cover.jpg": 3373736,
+        "screenshot-1.jpg": 3992202,
+        "screenshot-2.jpg": 256736,
+        "screenshot-4.jpg": 3992212
+      },
+      "v4": {
+        "cover.jpg": 4046316,
+        "screenshot-1.jpg": 3373736,
+        "screenshot-2.jpg": 256736,
+        "screenshot-4.jpg": 3992202
+      },
+      "v5": {
+        "cover.jpg": 4046316,
+        "screenshot-1.jpg": 3373736,
+        "screenshot-2.jpg": 3992212,
+        "screenshot-3.jpg": 256736
+      },
+      "v6": {
+        "cover.jpg": 3373736,
+        "screenshot-1.jpg": 3992202,
+        "screenshot-2.jpg": 256736,
+        "screenshot-4.jpg": 3992212
+      },
+      "v7": {
+        "cover.jpg": 4046316,
+        "screenshot-1.jpg": 3373736,
+        "screenshot-2.jpg": 256736,
+        "screenshot-4.jpg": 3992202
+      }
+    }
+  },
+  "jewelry": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 1191531,
+        "screenshot-1.jpg": 265906,
+        "screenshot-2.jpg": 3266700,
+        "screenshot-3.jpg": 15155686,
+        "screenshot-4.jpg": 1191531
+      },
+      "v1": {
+        "cover.jpg": 265906,
+        "screenshot-1.jpg": 3266700,
+        "screenshot-2.jpg": 15155686,
+        "screenshot-3.jpg": 1191531,
+        "screenshot-4.jpg": 265906
+      },
+      "v2": {
+        "cover.jpg": 3266700,
+        "screenshot-1.jpg": 15155686,
+        "screenshot-2.jpg": 1191531,
+        "screenshot-3.jpg": 265906,
+        "screenshot-4.jpg": 3266700
+      },
+      "v3": {
+        "cover.jpg": 1191531,
+        "screenshot-1.jpg": 265906,
+        "screenshot-2.jpg": 3266700,
+        "screenshot-3.jpg": 15155686,
+        "screenshot-4.jpg": 1191531
+      },
+      "v4": {
+        "cover.jpg": 265906,
+        "screenshot-1.jpg": 3266700,
+        "screenshot-2.jpg": 15155686,
+        "screenshot-3.jpg": 1191531,
+        "screenshot-4.jpg": 265906
+      },
+      "v5": {
+        "cover.jpg": 3266700,
+        "screenshot-1.jpg": 15155686,
+        "screenshot-2.jpg": 1191531,
+        "screenshot-3.jpg": 265906,
+        "screenshot-4.jpg": 3266700
+      },
+      "v6": {
+        "cover.jpg": 1191531,
+        "screenshot-1.jpg": 265906,
+        "screenshot-2.jpg": 3266700,
+        "screenshot-3.jpg": 15155686,
+        "screenshot-4.jpg": 1191531
+      },
+      "v7": {
+        "cover.jpg": 265906,
+        "screenshot-1.jpg": 3266700,
+        "screenshot-2.jpg": 15155686,
+        "screenshot-3.jpg": 1191531,
+        "screenshot-4.jpg": 265906
+      }
+    }
+  },
+  "electronics": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 3560560,
+        "screenshot-1.jpg": 788946,
+        "screenshot-3.jpg": 442150,
+        "screenshot-4.jpg": 3861969
+      },
+      "v1": {
+        "cover.jpg": 4442441,
+        "screenshot-1.jpg": 3560560,
+        "screenshot-2.jpg": 788946,
+        "screenshot-4.jpg": 442150
+      },
+      "v2": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 4442441,
+        "screenshot-2.jpg": 3560560,
+        "screenshot-3.jpg": 788946
+      },
+      "v3": {
+        "cover.jpg": 3560560,
+        "screenshot-1.jpg": 788946,
+        "screenshot-3.jpg": 442150,
+        "screenshot-4.jpg": 3861969
+      },
+      "v4": {
+        "cover.jpg": 4442441,
+        "screenshot-1.jpg": 3560560,
+        "screenshot-2.jpg": 788946,
+        "screenshot-4.jpg": 442150
+      },
+      "v5": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 4442441,
+        "screenshot-2.jpg": 3560560,
+        "screenshot-3.jpg": 788946
+      },
+      "v6": {
+        "cover.jpg": 3560560,
+        "screenshot-1.jpg": 788946,
+        "screenshot-3.jpg": 442150,
+        "screenshot-4.jpg": 3861969
+      },
+      "v7": {
+        "cover.jpg": 4442441,
+        "screenshot-1.jpg": 3560560,
+        "screenshot-2.jpg": 788946,
+        "screenshot-4.jpg": 442150
+      }
+    }
+  },
+  "car-rental": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 120049,
+        "screenshot-1.jpg": 1164778,
+        "screenshot-2.jpg": 372038,
+        "screenshot-3.jpg": 170811,
+        "screenshot-4.jpg": 1149137
+      },
+      "v1": {
+        "cover.jpg": 2365454,
+        "screenshot-1.jpg": 116675,
+        "screenshot-2.jpg": 120049,
+        "screenshot-3.jpg": 1164778,
+        "screenshot-4.jpg": 372038
+      },
+      "v2": {
+        "cover.jpg": 170811,
+        "screenshot-1.jpg": 1149137,
+        "screenshot-2.jpg": 2365454,
+        "screenshot-3.jpg": 116675,
+        "screenshot-4.jpg": 120049
+      },
+      "v3": {
+        "cover.jpg": 120049,
+        "screenshot-1.jpg": 1164778,
+        "screenshot-2.jpg": 372038,
+        "screenshot-3.jpg": 170811,
+        "screenshot-4.jpg": 1149137
+      },
+      "v4": {
+        "cover.jpg": 2365454,
+        "screenshot-1.jpg": 116675,
+        "screenshot-2.jpg": 120049,
+        "screenshot-3.jpg": 1164778,
+        "screenshot-4.jpg": 372038
+      },
+      "v5": {
+        "cover.jpg": 170811,
+        "screenshot-1.jpg": 1149137,
+        "screenshot-2.jpg": 2365454,
+        "screenshot-3.jpg": 116675,
+        "screenshot-4.jpg": 120049
+      },
+      "v6": {
+        "cover.jpg": 120049,
+        "screenshot-1.jpg": 1164778,
+        "screenshot-2.jpg": 372038,
+        "screenshot-3.jpg": 170811,
+        "screenshot-4.jpg": 1149137
+      },
+      "v7": {
+        "cover.jpg": 2365454,
+        "screenshot-1.jpg": 116675,
+        "screenshot-2.jpg": 120049,
+        "screenshot-3.jpg": 1164778,
+        "screenshot-4.jpg": 372038
+      }
+    }
+  },
+  "logistics": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 4484078,
+        "screenshot-1.jpg": 906494,
+        "screenshot-2.jpg": 1108101,
+        "screenshot-3.jpg": 219692,
+        "screenshot-4.jpg": 424616
+      },
+      "v1": {
+        "screenshot-1.jpg": 4484078,
+        "screenshot-2.jpg": 906494,
+        "screenshot-3.jpg": 1108101,
+        "screenshot-4.jpg": 219692
+      },
+      "v2": {
+        "cover.jpg": 424616,
+        "screenshot-2.jpg": 4484078,
+        "screenshot-3.jpg": 906494,
+        "screenshot-4.jpg": 1108101
+      },
+      "v3": {
+        "cover.jpg": 4484078,
+        "screenshot-1.jpg": 906494,
+        "screenshot-2.jpg": 1108101,
+        "screenshot-3.jpg": 219692,
+        "screenshot-4.jpg": 424616
+      },
+      "v4": {
+        "screenshot-1.jpg": 4484078,
+        "screenshot-2.jpg": 906494,
+        "screenshot-3.jpg": 1108101,
+        "screenshot-4.jpg": 219692
+      },
+      "v5": {
+        "cover.jpg": 424616,
+        "screenshot-2.jpg": 4484078,
+        "screenshot-3.jpg": 906494,
+        "screenshot-4.jpg": 1108101
+      },
+      "v6": {
+        "cover.jpg": 4484078,
+        "screenshot-1.jpg": 906494,
+        "screenshot-2.jpg": 1108101,
+        "screenshot-3.jpg": 219692,
+        "screenshot-4.jpg": 424616
+      },
+      "v7": {
+        "screenshot-1.jpg": 4484078,
+        "screenshot-2.jpg": 906494,
+        "screenshot-3.jpg": 1108101,
+        "screenshot-4.jpg": 219692
+      }
+    }
+  },
+  "medical": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 417325,
+        "screenshot-1.jpg": 4021775,
+        "screenshot-2.jpg": 263402,
+        "screenshot-3.jpg": 6129504
+      },
+      "v1": {
+        "cover.jpg": 846013,
+        "screenshot-1.jpg": 417325,
+        "screenshot-2.jpg": 4021775,
+        "screenshot-3.jpg": 263402,
+        "screenshot-4.jpg": 6129504
+      },
+      "v2": {
+        "screenshot-1.jpg": 846013,
+        "screenshot-2.jpg": 417325,
+        "screenshot-3.jpg": 4021775,
+        "screenshot-4.jpg": 263402
+      },
+      "v3": {
+        "cover.jpg": 417325,
+        "screenshot-1.jpg": 4021775,
+        "screenshot-2.jpg": 263402,
+        "screenshot-3.jpg": 6129504
+      },
+      "v4": {
+        "cover.jpg": 846013,
+        "screenshot-1.jpg": 417325,
+        "screenshot-2.jpg": 4021775,
+        "screenshot-3.jpg": 263402,
+        "screenshot-4.jpg": 6129504
+      },
+      "v5": {
+        "screenshot-1.jpg": 846013,
+        "screenshot-2.jpg": 417325,
+        "screenshot-3.jpg": 4021775,
+        "screenshot-4.jpg": 263402
+      },
+      "v6": {
+        "cover.jpg": 417325,
+        "screenshot-1.jpg": 4021775,
+        "screenshot-2.jpg": 263402,
+        "screenshot-3.jpg": 6129504
+      },
+      "v7": {
+        "cover.jpg": 846013,
+        "screenshot-1.jpg": 417325,
+        "screenshot-2.jpg": 4021775,
+        "screenshot-3.jpg": 263402,
+        "screenshot-4.jpg": 6129504
+      }
+    }
+  },
+  "education": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 5212345,
+        "screenshot-1.jpg": 5212361,
+        "screenshot-2.jpg": 8199522,
+        "screenshot-3.jpg": 5905706,
+        "screenshot-4.jpg": 8199564
+      },
+      "v1": {
+        "cover.jpg": 414515,
+        "screenshot-1.jpg": 4260477,
+        "screenshot-2.jpg": 5212383,
+        "screenshot-3.jpg": 5212345,
+        "screenshot-4.jpg": 5212361
+      },
+      "v2": {
+        "cover.jpg": 8199522,
+        "screenshot-1.jpg": 5905706,
+        "screenshot-2.jpg": 8199564,
+        "screenshot-3.jpg": 414515,
+        "screenshot-4.jpg": 4260477
+      },
+      "v3": {
+        "cover.jpg": 5212345,
+        "screenshot-1.jpg": 5212361,
+        "screenshot-2.jpg": 8199522,
+        "screenshot-3.jpg": 5905706,
+        "screenshot-4.jpg": 8199564
+      },
+      "v4": {
+        "cover.jpg": 414515,
+        "screenshot-1.jpg": 4260477,
+        "screenshot-2.jpg": 5212383,
+        "screenshot-3.jpg": 5212345,
+        "screenshot-4.jpg": 5212361
+      },
+      "v5": {
+        "cover.jpg": 8199522,
+        "screenshot-1.jpg": 5905706,
+        "screenshot-2.jpg": 8199564,
+        "screenshot-3.jpg": 414515,
+        "screenshot-4.jpg": 4260477
+      },
+      "v6": {
+        "cover.jpg": 5212345,
+        "screenshot-1.jpg": 5212361,
+        "screenshot-2.jpg": 8199522,
+        "screenshot-3.jpg": 5905706,
+        "screenshot-4.jpg": 8199564
+      },
+      "v7": {
+        "cover.jpg": 414515,
+        "screenshot-1.jpg": 4260477,
+        "screenshot-2.jpg": 5212383,
+        "screenshot-3.jpg": 5212345,
+        "screenshot-4.jpg": 5212361
+      }
+    }
+  },
+  "ai": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 1181675,
+        "screenshot-4.jpg": 265087
+      },
+      "v1": {
+        "cover.jpg": 546819,
+        "screenshot-1.jpg": 669619,
+        "screenshot-2.jpg": 590022,
+        "screenshot-3.jpg": 7947704,
+        "screenshot-4.jpg": 6801874
+      },
+      "v2": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 669619
+      },
+      "v3": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 1181675,
+        "screenshot-4.jpg": 265087
+      },
+      "v4": {
+        "cover.jpg": 546819,
+        "screenshot-1.jpg": 669619,
+        "screenshot-2.jpg": 590022,
+        "screenshot-3.jpg": 7947704,
+        "screenshot-4.jpg": 6801874
+      },
+      "v5": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 669619
+      },
+      "v6": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 1181675,
+        "screenshot-4.jpg": 265087
+      },
+      "v7": {
+        "cover.jpg": 546819,
+        "screenshot-1.jpg": 669619,
+        "screenshot-2.jpg": 590022,
+        "screenshot-3.jpg": 7947704,
+        "screenshot-4.jpg": 6801874
+      }
+    }
+  },
+  "saas": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 669619
+      },
+      "v1": {
+        "cover.jpg": 546819,
+        "screenshot-1.jpg": 265087,
+        "screenshot-2.jpg": 1181675,
+        "screenshot-3.jpg": 7947704,
+        "screenshot-4.jpg": 6801874
+      },
+      "v2": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3861969,
+        "screenshot-2.jpg": 1181263,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 577210
+      },
+      "v3": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 669619
+      },
+      "v4": {
+        "cover.jpg": 546819,
+        "screenshot-1.jpg": 265087,
+        "screenshot-2.jpg": 1181675,
+        "screenshot-3.jpg": 7947704,
+        "screenshot-4.jpg": 6801874
+      },
+      "v5": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3861969,
+        "screenshot-2.jpg": 1181263,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 577210
+      },
+      "v6": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 669619
+      },
+      "v7": {
+        "cover.jpg": 546819,
+        "screenshot-1.jpg": 265087,
+        "screenshot-2.jpg": 1181675,
+        "screenshot-3.jpg": 7947704,
+        "screenshot-4.jpg": 6801874
+      }
+    }
+  },
+  "crm": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3184290,
+        "screenshot-2.jpg": 3183153,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      },
+      "v1": {
+        "cover.jpg": 590022,
+        "screenshot-1.jpg": 7947704,
+        "screenshot-2.jpg": 7688460,
+        "screenshot-3.jpg": 3184460,
+        "screenshot-4.jpg": 3182814
+      },
+      "v2": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3861969,
+        "screenshot-2.jpg": 590022,
+        "screenshot-3.jpg": 1181263,
+        "screenshot-4.jpg": 7947704
+      },
+      "v3": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3184290,
+        "screenshot-2.jpg": 3183153,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      },
+      "v4": {
+        "cover.jpg": 590022,
+        "screenshot-1.jpg": 7947704,
+        "screenshot-2.jpg": 7688460,
+        "screenshot-3.jpg": 3184460,
+        "screenshot-4.jpg": 3182814
+      },
+      "v5": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3861969,
+        "screenshot-2.jpg": 590022,
+        "screenshot-3.jpg": 1181263,
+        "screenshot-4.jpg": 7947704
+      },
+      "v6": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3184290,
+        "screenshot-2.jpg": 3183153,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      },
+      "v7": {
+        "cover.jpg": 590022,
+        "screenshot-1.jpg": 7947704,
+        "screenshot-2.jpg": 7688460,
+        "screenshot-3.jpg": 3184460,
+        "screenshot-4.jpg": 3182814
+      }
+    }
+  },
+  "dashboard": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 590022,
+        "screenshot-1.jpg": 669619,
+        "screenshot-2.jpg": 7947704,
+        "screenshot-3.jpg": 6801874,
+        "screenshot-4.jpg": 3861969
+      },
+      "v1": {
+        "cover.jpg": 1181263,
+        "screenshot-1.jpg": 577210,
+        "screenshot-2.jpg": 546819,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 7947704
+      },
+      "v2": {
+        "cover.jpg": 6801874,
+        "screenshot-1.jpg": 669619,
+        "screenshot-2.jpg": 3861969,
+        "screenshot-3.jpg": 1181263,
+        "screenshot-4.jpg": 577210
+      },
+      "v3": {
+        "cover.jpg": 590022,
+        "screenshot-1.jpg": 669619,
+        "screenshot-2.jpg": 7947704,
+        "screenshot-3.jpg": 6801874,
+        "screenshot-4.jpg": 3861969
+      },
+      "v4": {
+        "cover.jpg": 1181263,
+        "screenshot-1.jpg": 577210,
+        "screenshot-2.jpg": 546819,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 7947704
+      },
+      "v5": {
+        "cover.jpg": 6801874,
+        "screenshot-1.jpg": 669619,
+        "screenshot-2.jpg": 3861969,
+        "screenshot-3.jpg": 1181263,
+        "screenshot-4.jpg": 577210
+      },
+      "v6": {
+        "cover.jpg": 590022,
+        "screenshot-1.jpg": 669619,
+        "screenshot-2.jpg": 7947704,
+        "screenshot-3.jpg": 6801874,
+        "screenshot-4.jpg": 3861969
+      },
+      "v7": {
+        "cover.jpg": 1181263,
+        "screenshot-1.jpg": 577210,
+        "screenshot-2.jpg": 546819,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 7947704
+      }
+    }
+  },
+  "enterprise": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3184290,
+        "screenshot-2.jpg": 7688460,
+        "screenshot-3.jpg": 3184460,
+        "screenshot-4.jpg": 3182814
+      },
+      "v1": {
+        "cover.jpg": 7692826,
+        "screenshot-1.jpg": 3182812,
+        "screenshot-2.jpg": 3861969,
+        "screenshot-3.jpg": 7688336,
+        "screenshot-4.jpg": 3184290
+      },
+      "v2": {
+        "cover.jpg": 7688460,
+        "screenshot-1.jpg": 3184460,
+        "screenshot-2.jpg": 7692826,
+        "screenshot-3.jpg": 3182812,
+        "screenshot-4.jpg": 3861969
+      },
+      "v3": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3184290,
+        "screenshot-2.jpg": 7688460,
+        "screenshot-3.jpg": 3184460,
+        "screenshot-4.jpg": 3182814
+      },
+      "v4": {
+        "cover.jpg": 7692826,
+        "screenshot-1.jpg": 3182812,
+        "screenshot-2.jpg": 3861969,
+        "screenshot-3.jpg": 7688336,
+        "screenshot-4.jpg": 3184290
+      },
+      "v5": {
+        "cover.jpg": 7688460,
+        "screenshot-1.jpg": 3184460,
+        "screenshot-2.jpg": 7692826,
+        "screenshot-3.jpg": 3182812,
+        "screenshot-4.jpg": 3861969
+      },
+      "v6": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3184290,
+        "screenshot-2.jpg": 7688460,
+        "screenshot-3.jpg": 3184460,
+        "screenshot-4.jpg": 3182814
+      },
+      "v7": {
+        "cover.jpg": 7692826,
+        "screenshot-1.jpg": 3182812,
+        "screenshot-2.jpg": 3861969,
+        "screenshot-3.jpg": 7688336,
+        "screenshot-4.jpg": 3184290
+      }
+    }
+  },
+  "digital": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 265087,
+        "screenshot-3.jpg": 577210,
+        "screenshot-4.jpg": 546819
+      },
+      "v1": {
+        "cover.jpg": 669619,
+        "screenshot-1.jpg": 590022,
+        "screenshot-2.jpg": 1181675,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      },
+      "v2": {
+        "cover.jpg": 265087,
+        "screenshot-1.jpg": 577210,
+        "screenshot-2.jpg": 546819,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 669619
+      },
+      "v3": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 265087,
+        "screenshot-3.jpg": 577210,
+        "screenshot-4.jpg": 546819
+      },
+      "v4": {
+        "cover.jpg": 669619,
+        "screenshot-1.jpg": 590022,
+        "screenshot-2.jpg": 1181675,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      },
+      "v5": {
+        "cover.jpg": 265087,
+        "screenshot-1.jpg": 577210,
+        "screenshot-2.jpg": 546819,
+        "screenshot-3.jpg": 590022,
+        "screenshot-4.jpg": 669619
+      },
+      "v6": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 265087,
+        "screenshot-3.jpg": 577210,
+        "screenshot-4.jpg": 546819
+      },
+      "v7": {
+        "cover.jpg": 669619,
+        "screenshot-1.jpg": 590022,
+        "screenshot-2.jpg": 1181675,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      }
+    }
+  },
+  "mobile-app": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 1092644,
+        "screenshot-1.jpg": 607812,
+        "screenshot-2.jpg": 788946,
+        "screenshot-3.jpg": 3560560,
+        "screenshot-4.jpg": 3861969
+      },
+      "v1": {
+        "cover.jpg": 1181263,
+        "screenshot-1.jpg": 265087,
+        "screenshot-2.jpg": 196644,
+        "screenshot-3.jpg": 1092644,
+        "screenshot-4.jpg": 607812
+      },
+      "v2": {
+        "cover.jpg": 788946,
+        "screenshot-1.jpg": 3560560,
+        "screenshot-2.jpg": 3861969,
+        "screenshot-3.jpg": 1181263,
+        "screenshot-4.jpg": 265087
+      },
+      "v3": {
+        "cover.jpg": 1092644,
+        "screenshot-1.jpg": 607812,
+        "screenshot-2.jpg": 788946,
+        "screenshot-3.jpg": 3560560,
+        "screenshot-4.jpg": 3861969
+      },
+      "v4": {
+        "cover.jpg": 1181263,
+        "screenshot-1.jpg": 265087,
+        "screenshot-2.jpg": 196644,
+        "screenshot-3.jpg": 1092644,
+        "screenshot-4.jpg": 607812
+      },
+      "v5": {
+        "cover.jpg": 788946,
+        "screenshot-1.jpg": 3560560,
+        "screenshot-2.jpg": 3861969,
+        "screenshot-3.jpg": 1181263,
+        "screenshot-4.jpg": 265087
+      },
+      "v6": {
+        "cover.jpg": 1092644,
+        "screenshot-1.jpg": 607812,
+        "screenshot-2.jpg": 788946,
+        "screenshot-3.jpg": 3560560,
+        "screenshot-4.jpg": 3861969
+      },
+      "v7": {
+        "cover.jpg": 1181263,
+        "screenshot-1.jpg": 265087,
+        "screenshot-2.jpg": 196644,
+        "screenshot-3.jpg": 1092644,
+        "screenshot-4.jpg": 607812
+      }
+    }
+  },
+  "ecommerce": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 5632401,
+        "screenshot-1.jpg": 5632399,
+        "screenshot-2.jpg": 1350789,
+        "screenshot-3.jpg": 2983468,
+        "screenshot-4.jpg": 1926769
+      },
+      "v1": {
+        "cover.jpg": 994517,
+        "screenshot-1.jpg": 1181396,
+        "screenshot-2.jpg": 5632401,
+        "screenshot-3.jpg": 5632399,
+        "screenshot-4.jpg": 1350789
+      },
+      "v2": {
+        "cover.jpg": 2983468,
+        "screenshot-1.jpg": 1926769,
+        "screenshot-2.jpg": 5632401,
+        "screenshot-3.jpg": 5632399,
+        "screenshot-4.jpg": 1350789
+      },
+      "v3": {
+        "cover.jpg": 5632401,
+        "screenshot-1.jpg": 5632399,
+        "screenshot-2.jpg": 1350789,
+        "screenshot-3.jpg": 2983468,
+        "screenshot-4.jpg": 1926769
+      },
+      "v4": {
+        "cover.jpg": 994517,
+        "screenshot-1.jpg": 1181396,
+        "screenshot-2.jpg": 5632401,
+        "screenshot-3.jpg": 5632399,
+        "screenshot-4.jpg": 1350789
+      },
+      "v5": {
+        "cover.jpg": 2983468,
+        "screenshot-1.jpg": 1926769,
+        "screenshot-2.jpg": 5632401,
+        "screenshot-3.jpg": 5632399,
+        "screenshot-4.jpg": 1350789
+      },
+      "v6": {
+        "cover.jpg": 5632401,
+        "screenshot-1.jpg": 5632399,
+        "screenshot-2.jpg": 1350789,
+        "screenshot-3.jpg": 2983468,
+        "screenshot-4.jpg": 1926769
+      },
+      "v7": {
+        "cover.jpg": 994517,
+        "screenshot-1.jpg": 1181396,
+        "screenshot-2.jpg": 5632401,
+        "screenshot-3.jpg": 5632399,
+        "screenshot-4.jpg": 1350789
+      }
+    }
+  },
+  "fitness": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 2261483,
+        "screenshot-1.jpg": 863988,
+        "screenshot-2.jpg": 841130,
+        "screenshot-3.jpg": 1229356,
+        "screenshot-4.jpg": 416476
+      },
+      "v1": {
+        "screenshot-1.jpg": 2261483,
+        "screenshot-2.jpg": 863988,
+        "screenshot-3.jpg": 841130,
+        "screenshot-4.jpg": 1229356
+      },
+      "v2": {
+        "cover.jpg": 416476,
+        "screenshot-2.jpg": 2261483,
+        "screenshot-3.jpg": 863988,
+        "screenshot-4.jpg": 841130
+      },
+      "v3": {
+        "cover.jpg": 2261483,
+        "screenshot-1.jpg": 863988,
+        "screenshot-2.jpg": 841130,
+        "screenshot-3.jpg": 1229356,
+        "screenshot-4.jpg": 416476
+      },
+      "v4": {
+        "screenshot-1.jpg": 2261483,
+        "screenshot-2.jpg": 863988,
+        "screenshot-3.jpg": 841130,
+        "screenshot-4.jpg": 1229356
+      },
+      "v5": {
+        "cover.jpg": 416476,
+        "screenshot-2.jpg": 2261483,
+        "screenshot-3.jpg": 863988,
+        "screenshot-4.jpg": 841130
+      },
+      "v6": {
+        "cover.jpg": 2261483,
+        "screenshot-1.jpg": 863988,
+        "screenshot-2.jpg": 841130,
+        "screenshot-3.jpg": 1229356,
+        "screenshot-4.jpg": 416476
+      },
+      "v7": {
+        "screenshot-1.jpg": 2261483,
+        "screenshot-2.jpg": 863988,
+        "screenshot-3.jpg": 841130,
+        "screenshot-4.jpg": 1229356
+      }
+    }
+  },
+  "finance": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 6801874,
+        "screenshot-1.jpg": 7947704,
+        "screenshot-2.jpg": 7948003,
+        "screenshot-4.jpg": 4968384
+      },
+      "v1": {
+        "cover.jpg": 6801648,
+        "screenshot-1.jpg": 4386431,
+        "screenshot-2.jpg": 6801874,
+        "screenshot-3.jpg": 7947704
+      },
+      "v2": {
+        "cover.jpg": 4968384,
+        "screenshot-1.jpg": 6801648,
+        "screenshot-2.jpg": 4386431,
+        "screenshot-3.jpg": 7948003,
+        "screenshot-4.jpg": 6801874
+      },
+      "v3": {
+        "cover.jpg": 6801874,
+        "screenshot-1.jpg": 7947704,
+        "screenshot-2.jpg": 7948003,
+        "screenshot-4.jpg": 4968384
+      },
+      "v4": {
+        "cover.jpg": 6801648,
+        "screenshot-1.jpg": 4386431,
+        "screenshot-2.jpg": 6801874,
+        "screenshot-3.jpg": 7947704
+      },
+      "v5": {
+        "cover.jpg": 4968384,
+        "screenshot-1.jpg": 6801648,
+        "screenshot-2.jpg": 4386431,
+        "screenshot-3.jpg": 7948003,
+        "screenshot-4.jpg": 6801874
+      },
+      "v6": {
+        "cover.jpg": 6801874,
+        "screenshot-1.jpg": 7947704,
+        "screenshot-2.jpg": 7948003,
+        "screenshot-4.jpg": 4968384
+      },
+      "v7": {
+        "cover.jpg": 6801648,
+        "screenshot-1.jpg": 4386431,
+        "screenshot-2.jpg": 6801874,
+        "screenshot-3.jpg": 7947704
+      }
+    }
+  },
+  "crypto": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 6801874,
+        "screenshot-2.jpg": 4968384,
+        "screenshot-3.jpg": 6801648,
+        "screenshot-4.jpg": 4386431
+      },
+      "v1": {
+        "cover.jpg": 7947704,
+        "screenshot-1.jpg": 7948003,
+        "screenshot-2.jpg": 6801874,
+        "screenshot-4.jpg": 4968384
+      },
+      "v2": {
+        "cover.jpg": 6801648,
+        "screenshot-1.jpg": 4386431,
+        "screenshot-2.jpg": 6801874,
+        "screenshot-3.jpg": 7947704
+      },
+      "v3": {
+        "cover.jpg": 6801874,
+        "screenshot-2.jpg": 4968384,
+        "screenshot-3.jpg": 6801648,
+        "screenshot-4.jpg": 4386431
+      },
+      "v4": {
+        "cover.jpg": 7947704,
+        "screenshot-1.jpg": 7948003,
+        "screenshot-2.jpg": 6801874,
+        "screenshot-4.jpg": 4968384
+      },
+      "v5": {
+        "cover.jpg": 6801648,
+        "screenshot-1.jpg": 4386431,
+        "screenshot-2.jpg": 6801874,
+        "screenshot-3.jpg": 7947704
+      },
+      "v6": {
+        "cover.jpg": 6801874,
+        "screenshot-2.jpg": 4968384,
+        "screenshot-3.jpg": 6801648,
+        "screenshot-4.jpg": 4386431
+      },
+      "v7": {
+        "cover.jpg": 7947704,
+        "screenshot-1.jpg": 7948003,
+        "screenshot-2.jpg": 6801874,
+        "screenshot-4.jpg": 4968384
+      }
+    }
+  },
+  "marketplace": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 7688460,
+        "screenshot-2.jpg": 3184290,
+        "screenshot-3.jpg": 3183153,
+        "screenshot-4.jpg": 541216
+      },
+      "v1": {
+        "cover.jpg": 3184460,
+        "screenshot-1.jpg": 7688336,
+        "screenshot-2.jpg": 7688460,
+        "screenshot-3.jpg": 3184290,
+        "screenshot-4.jpg": 541216
+      },
+      "v2": {
+        "cover.jpg": 3183153,
+        "screenshot-1.jpg": 3184460,
+        "screenshot-2.jpg": 7688336,
+        "screenshot-3.jpg": 7688460,
+        "screenshot-4.jpg": 3184290
+      },
+      "v3": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 7688460,
+        "screenshot-2.jpg": 3184290,
+        "screenshot-3.jpg": 3183153,
+        "screenshot-4.jpg": 541216
+      },
+      "v4": {
+        "cover.jpg": 3184460,
+        "screenshot-1.jpg": 7688336,
+        "screenshot-2.jpg": 7688460,
+        "screenshot-3.jpg": 3184290,
+        "screenshot-4.jpg": 541216
+      },
+      "v5": {
+        "cover.jpg": 3183153,
+        "screenshot-1.jpg": 3184460,
+        "screenshot-2.jpg": 7688336,
+        "screenshot-3.jpg": 7688460,
+        "screenshot-4.jpg": 3184290
+      },
+      "v6": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 7688460,
+        "screenshot-2.jpg": 3184290,
+        "screenshot-3.jpg": 3183153,
+        "screenshot-4.jpg": 541216
+      },
+      "v7": {
+        "cover.jpg": 3184460,
+        "screenshot-1.jpg": 7688336,
+        "screenshot-2.jpg": 7688460,
+        "screenshot-3.jpg": 3184290,
+        "screenshot-4.jpg": 541216
+      }
+    }
+  },
+  "job-board": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 7688460,
+        "screenshot-2.jpg": 3184290,
+        "screenshot-3.jpg": 541216,
+        "screenshot-4.jpg": 3183153
+      },
+      "v1": {
+        "cover.jpg": 3184460,
+        "screenshot-1.jpg": 7692826,
+        "screenshot-2.jpg": 7688336,
+        "screenshot-3.jpg": 7688460,
+        "screenshot-4.jpg": 3184290
+      },
+      "v2": {
+        "cover.jpg": 541216,
+        "screenshot-1.jpg": 3183153,
+        "screenshot-2.jpg": 7692826,
+        "screenshot-3.jpg": 3184460,
+        "screenshot-4.jpg": 7688336
+      },
+      "v3": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 7688460,
+        "screenshot-2.jpg": 3184290,
+        "screenshot-3.jpg": 541216,
+        "screenshot-4.jpg": 3183153
+      },
+      "v4": {
+        "cover.jpg": 3184460,
+        "screenshot-1.jpg": 7692826,
+        "screenshot-2.jpg": 7688336,
+        "screenshot-3.jpg": 7688460,
+        "screenshot-4.jpg": 3184290
+      },
+      "v5": {
+        "cover.jpg": 541216,
+        "screenshot-1.jpg": 3183153,
+        "screenshot-2.jpg": 7692826,
+        "screenshot-3.jpg": 3184460,
+        "screenshot-4.jpg": 7688336
+      },
+      "v6": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 7688460,
+        "screenshot-2.jpg": 3184290,
+        "screenshot-3.jpg": 541216,
+        "screenshot-4.jpg": 3183153
+      },
+      "v7": {
+        "cover.jpg": 3184460,
+        "screenshot-1.jpg": 7692826,
+        "screenshot-2.jpg": 7688336,
+        "screenshot-3.jpg": 7688460,
+        "screenshot-4.jpg": 3184290
+      }
+    }
+  },
+  "event": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 2774557,
+        "screenshot-1.jpg": 2774556,
+        "screenshot-2.jpg": 1763075,
+        "screenshot-3.jpg": 11575598,
+        "screenshot-4.jpg": 2774557
+      },
+      "v1": {
+        "cover.jpg": 2774556,
+        "screenshot-1.jpg": 1763075,
+        "screenshot-2.jpg": 11575598,
+        "screenshot-3.jpg": 2774557,
+        "screenshot-4.jpg": 2774556
+      },
+      "v2": {
+        "cover.jpg": 1763075,
+        "screenshot-1.jpg": 11575598,
+        "screenshot-2.jpg": 2774557,
+        "screenshot-3.jpg": 2774556,
+        "screenshot-4.jpg": 1763075
+      },
+      "v3": {
+        "cover.jpg": 2774557,
+        "screenshot-1.jpg": 2774556,
+        "screenshot-2.jpg": 1763075,
+        "screenshot-3.jpg": 11575598,
+        "screenshot-4.jpg": 2774557
+      },
+      "v4": {
+        "cover.jpg": 2774556,
+        "screenshot-1.jpg": 1763075,
+        "screenshot-2.jpg": 11575598,
+        "screenshot-3.jpg": 2774557,
+        "screenshot-4.jpg": 2774556
+      },
+      "v5": {
+        "cover.jpg": 1763075,
+        "screenshot-1.jpg": 11575598,
+        "screenshot-2.jpg": 2774557,
+        "screenshot-3.jpg": 2774556,
+        "screenshot-4.jpg": 1763075
+      },
+      "v6": {
+        "cover.jpg": 2774557,
+        "screenshot-1.jpg": 2774556,
+        "screenshot-2.jpg": 1763075,
+        "screenshot-3.jpg": 11575598,
+        "screenshot-4.jpg": 2774557
+      },
+      "v7": {
+        "cover.jpg": 2774556,
+        "screenshot-1.jpg": 1763075,
+        "screenshot-2.jpg": 11575598,
+        "screenshot-3.jpg": 2774557,
+        "screenshot-4.jpg": 2774556
+      }
+    }
+  },
+  "agency": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 3184290,
+        "screenshot-1.jpg": 3183153,
+        "screenshot-2.jpg": 3184460,
+        "screenshot-3.jpg": 3182814,
+        "screenshot-4.jpg": 7692826
+      },
+      "v1": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3182812,
+        "screenshot-2.jpg": 3184290,
+        "screenshot-3.jpg": 3183153,
+        "screenshot-4.jpg": 3184460
+      },
+      "v2": {
+        "cover.jpg": 7692826,
+        "screenshot-1.jpg": 7688336,
+        "screenshot-2.jpg": 3182814,
+        "screenshot-3.jpg": 3182812,
+        "screenshot-4.jpg": 3184290
+      },
+      "v3": {
+        "cover.jpg": 3184290,
+        "screenshot-1.jpg": 3183153,
+        "screenshot-2.jpg": 3184460,
+        "screenshot-3.jpg": 3182814,
+        "screenshot-4.jpg": 7692826
+      },
+      "v4": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3182812,
+        "screenshot-2.jpg": 3184290,
+        "screenshot-3.jpg": 3183153,
+        "screenshot-4.jpg": 3184460
+      },
+      "v5": {
+        "cover.jpg": 7692826,
+        "screenshot-1.jpg": 7688336,
+        "screenshot-2.jpg": 3182814,
+        "screenshot-3.jpg": 3182812,
+        "screenshot-4.jpg": 3184290
+      },
+      "v6": {
+        "cover.jpg": 3184290,
+        "screenshot-1.jpg": 3183153,
+        "screenshot-2.jpg": 3184460,
+        "screenshot-3.jpg": 3182814,
+        "screenshot-4.jpg": 7692826
+      },
+      "v7": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 3182812,
+        "screenshot-2.jpg": 3184290,
+        "screenshot-3.jpg": 3183153,
+        "screenshot-4.jpg": 3184460
+      }
+    }
+  },
+  "business": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 3184290,
+        "screenshot-1.jpg": 3183153,
+        "screenshot-2.jpg": 3184460,
+        "screenshot-3.jpg": 3182814,
+        "screenshot-4.jpg": 7692826
+      },
+      "v1": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 7688460,
+        "screenshot-2.jpg": 3182812,
+        "screenshot-3.jpg": 3184290,
+        "screenshot-4.jpg": 3183153
+      },
+      "v2": {
+        "cover.jpg": 3184460,
+        "screenshot-1.jpg": 7692826,
+        "screenshot-2.jpg": 7688336,
+        "screenshot-3.jpg": 3182814,
+        "screenshot-4.jpg": 3182812
+      },
+      "v3": {
+        "cover.jpg": 3184290,
+        "screenshot-1.jpg": 3183153,
+        "screenshot-2.jpg": 3184460,
+        "screenshot-3.jpg": 3182814,
+        "screenshot-4.jpg": 7692826
+      },
+      "v4": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 7688460,
+        "screenshot-2.jpg": 3182812,
+        "screenshot-3.jpg": 3184290,
+        "screenshot-4.jpg": 3183153
+      },
+      "v5": {
+        "cover.jpg": 3184460,
+        "screenshot-1.jpg": 7692826,
+        "screenshot-2.jpg": 7688336,
+        "screenshot-3.jpg": 3182814,
+        "screenshot-4.jpg": 3182812
+      },
+      "v6": {
+        "cover.jpg": 3184290,
+        "screenshot-1.jpg": 3183153,
+        "screenshot-2.jpg": 3184460,
+        "screenshot-3.jpg": 3182814,
+        "screenshot-4.jpg": 7692826
+      },
+      "v7": {
+        "cover.jpg": 7688336,
+        "screenshot-1.jpg": 7688460,
+        "screenshot-2.jpg": 3182812,
+        "screenshot-3.jpg": 3184290,
+        "screenshot-4.jpg": 3183153
+      }
+    }
+  },
+  "landing": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 265087,
+        "screenshot-3.jpg": 196644,
+        "screenshot-4.jpg": 577210
+      },
+      "v1": {
+        "cover.jpg": 546819,
+        "screenshot-1.jpg": 669619,
+        "screenshot-2.jpg": 590022,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      },
+      "v2": {
+        "cover.jpg": 265087,
+        "screenshot-1.jpg": 196644,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 546819,
+        "screenshot-4.jpg": 590022
+      },
+      "v3": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 265087,
+        "screenshot-3.jpg": 196644,
+        "screenshot-4.jpg": 577210
+      },
+      "v4": {
+        "cover.jpg": 546819,
+        "screenshot-1.jpg": 669619,
+        "screenshot-2.jpg": 590022,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      },
+      "v5": {
+        "cover.jpg": 265087,
+        "screenshot-1.jpg": 196644,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 546819,
+        "screenshot-4.jpg": 590022
+      },
+      "v6": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 265087,
+        "screenshot-3.jpg": 196644,
+        "screenshot-4.jpg": 577210
+      },
+      "v7": {
+        "cover.jpg": 546819,
+        "screenshot-1.jpg": 669619,
+        "screenshot-2.jpg": 590022,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      }
+    }
+  },
+  "portfolio": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 265087,
+        "screenshot-3.jpg": 196644,
+        "screenshot-4.jpg": 577210
+      },
+      "v1": {
+        "cover.jpg": 3184290,
+        "screenshot-1.jpg": 3184460,
+        "screenshot-2.jpg": 7688336,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      },
+      "v2": {
+        "cover.jpg": 265087,
+        "screenshot-1.jpg": 196644,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 3184290,
+        "screenshot-4.jpg": 3184460
+      },
+      "v3": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 265087,
+        "screenshot-3.jpg": 196644,
+        "screenshot-4.jpg": 577210
+      },
+      "v4": {
+        "cover.jpg": 3184290,
+        "screenshot-1.jpg": 3184460,
+        "screenshot-2.jpg": 7688336,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      },
+      "v5": {
+        "cover.jpg": 265087,
+        "screenshot-1.jpg": 196644,
+        "screenshot-2.jpg": 577210,
+        "screenshot-3.jpg": 3184290,
+        "screenshot-4.jpg": 3184460
+      },
+      "v6": {
+        "cover.jpg": 3861969,
+        "screenshot-1.jpg": 1181263,
+        "screenshot-2.jpg": 265087,
+        "screenshot-3.jpg": 196644,
+        "screenshot-4.jpg": 577210
+      },
+      "v7": {
+        "cover.jpg": 3184290,
+        "screenshot-1.jpg": 3184460,
+        "screenshot-2.jpg": 7688336,
+        "screenshot-3.jpg": 3861969,
+        "screenshot-4.jpg": 1181263
+      }
+    }
+  },
+  "furniture": {
+    "pool_size": 15,
+    "variants": {
+      "v0": {
+        "cover.jpg": 1350789,
+        "screenshot-1.jpg": 1571468,
+        "screenshot-2.jpg": 2102587,
+        "screenshot-3.jpg": 276724
+      },
+      "v1": {
+        "cover.jpg": 1571453,
+        "screenshot-1.jpg": 276551,
+        "screenshot-2.jpg": 1350789,
+        "screenshot-3.jpg": 1571468,
+        "screenshot-4.jpg": 2102587
+      },
+      "v2": {
+        "cover.jpg": 276724,
+        "screenshot-2.jpg": 1571453,
+        "screenshot-3.jpg": 276551,
+        "screenshot-4.jpg": 1350789
+      },
+      "v3": {
+        "cover.jpg": 1350789,
+        "screenshot-1.jpg": 1571468,
+        "screenshot-2.jpg": 2102587,
+        "screenshot-3.jpg": 276724
+      },
+      "v4": {
+        "cover.jpg": 1571453,
+        "screenshot-1.jpg": 276551,
+        "screenshot-2.jpg": 1350789,
+        "screenshot-3.jpg": 1571468,
+        "screenshot-4.jpg": 2102587
+      },
+      "v5": {
+        "cover.jpg": 276724,
+        "screenshot-2.jpg": 1571453,
+        "screenshot-3.jpg": 276551,
+        "screenshot-4.jpg": 1350789
+      },
+      "v6": {
+        "cover.jpg": 1350789,
+        "screenshot-1.jpg": 1571468,
+        "screenshot-2.jpg": 2102587,
+        "screenshot-3.jpg": 276724
+      },
+      "v7": {
+        "cover.jpg": 1571453,
+        "screenshot-1.jpg": 276551,
+        "screenshot-2.jpg": 1350789,
+        "screenshot-3.jpg": 1571468,
+        "screenshot-4.jpg": 2102587
+      }
+    }
+  }
+}

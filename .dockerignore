@@ -1,0 +1,65 @@
+# Dependencies & build output
+node_modules
+.next
+.pnpm-store
+
+# VCS
+.git
+.gitignore
+
+# Secrets & environment (never bake into the image)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Legacy / private documents and uploads (runtime volume provides uploads)
+uploads
+public/uploads
+"pdf files"
+ff
+docs
+*.log
+
+# Database backups (always kept outside Git and outside the image)
+backups
+*.bak
+*.backup
+*.archive
+*.tgz
+*.tar.gz
+
+# Dev / test artefacts
+coverage
+tsconfig.tsbuildinfo
+__pycache__
+*.pyc
+scripts/*.sh.local
+
+# Docker files (not needed inside the image)
+docker-compose*.yml
+.dockerignore
+pdf files/
+uploads/
+backups/
+node_modules/
+.next/
+.git/
+*.tsbuildinfo
+*.bson
+
+pdf files/
+public/images/ready-made-stores/
+public/images/portfolio/
+public/sim-media/
+public/teachers/
+public/gallery/
+node_modules/
+.next/
+uploads/
+public/uploads/
+backups/
+*.tsbuildinfo

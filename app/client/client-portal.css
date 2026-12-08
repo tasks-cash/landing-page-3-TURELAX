@@ -1,0 +1,817 @@
+/* ─── TURELAX Client Portal — premium light identity ───
+   Mirrors the approved public website (app/globals.css tokens).
+   Scoped to .client-portal (customer area) and .lux-dialog-root (portaled
+   customer dialogs) so the admin panel and public pages are unaffected. */
+.client-portal {
+  --lux-bg: #f8f7f4;
+  --lux-bg-elevated: #ffffff;
+  --lux-surface: #ffffff;
+  --lux-surface-soft: #f1efea;
+  --lux-surface-hover: #f1efea;
+  --lux-border: #e2ded6;
+  --lux-border-strong: #d8d2c8;
+  --lux-text: #171717;
+  --lux-text-body: #363636;
+  --lux-text-secondary: #66645f;
+  --lux-text-muted: #77736d;
+  --lux-accent: #bfa17b;
+  --lux-accent-strong: #8b7355;
+  --lux-active: #eeece6;
+  --lux-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --lux-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  background: var(--lux-bg);
+  color: var(--lux-text);
+}
+
+.client-portal ::selection {
+  background: rgba(191, 161, 123, 0.35);
+  color: #171717;
+}
+
+.lux-canvas {
+  background: var(--lux-bg);
+}
+
+.client-portal .lux-grain,
+.client-portal .lux-orb {
+  display: none;
+}
+
+/* Sidebar */
+.client-portal .lux-sidebar {
+  background: #ffffff;
+  border: 1px solid var(--lux-border);
+  border-radius: 16px;
+  margin: 12px;
+  height: calc(100vh - 24px);
+  box-shadow: 0 12px 40px rgba(23, 23, 23, 0.06);
+}
+
+.client-portal .lux-nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--lux-text-secondary);
+  transition: all 0.25s var(--lux-ease);
+}
+
+.client-portal .lux-nav-item:hover {
+  color: var(--lux-text);
+  background: var(--lux-surface-hover);
+  transform: translateX(2px);
+}
+
+.client-portal .lux-nav-item-active {
+  color: var(--lux-text);
+  background: var(--lux-active);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px rgba(191, 161, 123, 0.35);
+}
+
+/* Refined sand accent bar (replaces purple selection indicator) */
+.client-portal .lux-nav-item-active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 18px;
+  border-radius: 0 4px 4px 0;
+  background: var(--lux-accent);
+}
+
+/* Topbar */
+.client-portal .lux-topbar {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--lux-border);
+}
+
+.client-portal .lux-search {
+  background: #ffffff;
+  border: 1px solid var(--lux-border);
+  border-radius: 10px;
+  transition: all 0.25s var(--lux-ease);
+}
+
+.client-portal .lux-search:focus-within {
+  border-color: var(--lux-accent-strong);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(139, 115, 85, 0.12);
+}
+
+/* Cards */
+.client-portal .lux-card {
+  background: var(--lux-surface);
+  border: 1px solid var(--lux-border);
+  border-radius: 14px;
+  transition: all 0.35s var(--lux-ease);
+}
+
+.client-portal .lux-card:hover {
+  border-color: rgba(191, 161, 123, 0.55);
+  transform: translateY(-2px);
+  box-shadow: 0 18px 40px rgba(23, 23, 23, 0.08);
+}
+
+.client-portal .lux-card-glow::before {
+  display: none;
+}
+
+/* Typography */
+.client-portal .lux-display {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
+  color: var(--lux-text);
+}
+
+.client-portal .lux-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lux-text-muted);
+}
+
+.client-portal .lux-gradient-text {
+  background: none;
+  color: var(--lux-text);
+  animation: none;
+}
+
+.client-portal .lux-accent-text {
+  background: none;
+  color: var(--lux-accent-strong);
+}
+
+/* Hero */
+.client-portal .lux-hero {
+  position: relative;
+  padding: 40px 0 48px;
+  overflow: hidden;
+}
+
+.client-portal .lux-hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--lux-border);
+}
+
+.client-portal .lux-hero-mesh {
+  display: none;
+}
+
+/* Bento grid */
+.client-portal .lux-bento {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 1024px) {
+  .client-portal .lux-bento {
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: minmax(120px, auto);
+  }
+}
+
+.client-portal .lux-stat {
+  padding: 24px;
+}
+
+.client-portal .lux-stat-value {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 2.25rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--lux-text);
+}
+
+/* Progress */
+.client-portal .lux-progress-track {
+  height: 4px;
+  border-radius: 999px;
+  background: var(--lux-surface-soft);
+  overflow: hidden;
+}
+
+.client-portal .lux-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--lux-accent);
+}
+
+/* Buttons */
+.client-portal .lux-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ffffff;
+  background: #171717;
+  border: 1px solid #171717;
+  transition: all 0.25s var(--lux-ease);
+}
+
+.client-portal .lux-btn-primary:hover {
+  background: #363636;
+  border-color: #363636;
+  transform: translateY(-1px);
+}
+
+.client-portal .lux-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--lux-text);
+  border: 1px solid var(--lux-border-strong);
+  background: #ffffff;
+  transition: all 0.25s var(--lux-ease);
+}
+
+.client-portal .lux-btn-ghost:hover {
+  color: var(--lux-text);
+  border-color: var(--lux-accent-strong);
+  background: var(--lux-surface-hover);
+}
+
+/* Panels */
+.client-portal .lux-panel {
+  border: 1px solid var(--lux-border);
+  border-radius: 16px;
+  background: var(--lux-surface);
+  overflow: hidden;
+}
+
+.client-portal .lux-panel-header {
+  border-bottom: 1px solid var(--lux-border);
+  padding: 20px 24px;
+}
+
+/* Loader */
+.client-portal .lux-loader-ring {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid var(--lux-border);
+  border-top-color: var(--lux-accent-strong);
+  animation: lux-spin 0.9s linear infinite;
+}
+
+@keyframes lux-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Filter pills */
+.client-portal .lux-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--lux-text-secondary);
+  border: 1px solid var(--lux-border);
+  background: #ffffff;
+  transition: all 0.25s var(--lux-ease);
+}
+
+.client-portal .lux-pill:hover {
+  color: var(--lux-text);
+  border-color: var(--lux-accent);
+  background: var(--lux-surface-hover);
+}
+
+.client-portal .lux-pill-active {
+  color: #171717;
+  font-weight: 600;
+  border-color: var(--lux-accent);
+  background: var(--lux-active);
+}
+
+/* Back link */
+.client-portal .lux-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--lux-text-secondary);
+  transition: color 0.25s var(--lux-ease);
+}
+
+.client-portal .lux-back:hover {
+  color: var(--lux-accent-strong);
+}
+
+/* Data tables */
+.client-portal table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.client-portal thead th {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: var(--lux-text-muted) !important;
+  border-bottom: 1px solid var(--lux-border) !important;
+}
+
+.client-portal tbody tr {
+  transition: background 0.25s var(--lux-ease);
+}
+
+.client-portal tbody tr:hover {
+  background: #faf9f6 !important;
+}
+
+/* Skeleton shimmer */
+.client-portal .lux-skeleton,
+.client-portal .skeleton {
+  background: linear-gradient(90deg, #f1efea 0%, #e8e4dc 50%, #f1efea 100%) !important;
+  background-size: 200% 100% !important;
+  animation: lux-skeleton 1.6s ease-in-out infinite;
+}
+
+@keyframes lux-skeleton {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Page transitions */
+.client-portal .lux-fade-up {
+  animation: lux-fade-up 0.6s var(--lux-ease) backwards;
+}
+
+@keyframes lux-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.client-portal .lux-stagger > *:nth-child(1) { animation-delay: 0.05s; }
+.client-portal .lux-stagger > *:nth-child(2) { animation-delay: 0.1s; }
+.client-portal .lux-stagger > *:nth-child(3) { animation-delay: 0.15s; }
+.client-portal .lux-stagger > *:nth-child(4) { animation-delay: 0.2s; }
+.client-portal .lux-stagger > *:nth-child(5) { animation-delay: 0.25s; }
+.client-portal .lux-stagger > *:nth-child(6) { animation-delay: 0.3s; }
+
+/* Support / messages panels */
+.client-portal .lux-comms-panel {
+  min-height: calc(100vh - 12rem);
+  border-radius: 16px;
+  border: 1px solid var(--lux-border);
+  background: var(--lux-surface);
+  overflow: hidden;
+}
+
+.client-portal .lux-message-thread {
+  scroll-behavior: smooth;
+}
+
+.client-portal ::-webkit-scrollbar-thumb {
+  background: rgba(23, 23, 23, 0.18);
+  border-radius: 999px;
+}
+
+/* ─── Readability remap ───────────────────────────────────────────────────
+   Shared portal components were authored with dark-SaaS utility classes.
+   These scoped rules translate them to the TURELAX light palette inside the
+   customer area and its portaled dialogs only. */
+.client-portal,
+.lux-dialog-root {
+  color: #171717;
+}
+
+/* Empty states use CSS variables for their inline treatments so the same
+   component reads correctly on the light customer canvas. */
+.client-portal {
+  --empty-border: #d8d2c8;
+  --empty-bg: radial-gradient(ellipse at 50% 0%, rgba(191, 161, 123, 0.12), transparent 55%);
+}
+
+.client-portal .text-white,
+.client-portal .text-zinc-50,
+.client-portal .text-zinc-100,
+.client-portal .text-zinc-200,
+.client-portal .text-zinc-300,
+.client-portal .text-slate-50,
+.client-portal .text-slate-100,
+.client-portal .text-slate-200,
+.client-portal .text-slate-300,
+.lux-dialog-root .text-white,
+.lux-dialog-root .text-zinc-50,
+.lux-dialog-root .text-zinc-100,
+.lux-dialog-root .text-zinc-200,
+.lux-dialog-root .text-zinc-300,
+.lux-dialog-root .text-slate-50,
+.lux-dialog-root .text-slate-100,
+.lux-dialog-root .text-slate-200,
+.lux-dialog-root .text-slate-300 {
+  color: #171717 !important;
+}
+
+.client-portal .text-zinc-400,
+.client-portal .text-zinc-500,
+.client-portal .text-slate-400,
+.client-portal .text-slate-500,
+.lux-dialog-root .text-zinc-400,
+.lux-dialog-root .text-zinc-500,
+.lux-dialog-root .text-slate-400,
+.lux-dialog-root .text-slate-500 {
+  color: #66645f !important;
+}
+
+.client-portal .text-zinc-600,
+.client-portal .text-zinc-700,
+.client-portal .text-slate-600,
+.client-portal .text-slate-700,
+.client-portal .placeholder\:text-zinc-600::placeholder,
+.client-portal .placeholder\:text-zinc-700::placeholder,
+.client-portal .placeholder\:text-slate-600::placeholder,
+.lux-dialog-root .text-zinc-600,
+.lux-dialog-root .text-zinc-700,
+.lux-dialog-root .text-slate-600,
+.lux-dialog-root .text-slate-700 {
+  color: #77736d !important;
+}
+
+/* Light pill buttons in legacy markup become primary ink buttons */
+.client-portal a.bg-white:not(.lux-btn-primary),
+.client-portal button.bg-white:not(.lux-btn-primary) {
+  background: #171717 !important;
+  color: #ffffff !important;
+  border-color: #171717;
+}
+
+.client-portal a.bg-white:not(.lux-btn-primary):hover,
+.client-portal button.bg-white:not(.lux-btn-primary):hover {
+  background: #363636 !important;
+  border-color: #363636;
+}
+
+/* Primary ink buttons ALWAYS keep a white foreground — including nested
+   spans, labels and icons. Higher specificity + !important beats the
+   white-text remap above. */
+.client-portal a.bg-white:not(.lux-btn-primary),
+.client-portal button.bg-white:not(.lux-btn-primary),
+.client-portal .lux-btn-primary,
+.client-portal .tx-btn-primary,
+.client-portal .btn-primary,
+.client-portal a[class*="bg-[#171717]"],
+.client-portal button[class*="bg-[#171717]"],
+.client-portal a[class*="bg-ink"],
+.client-portal button[class*="bg-ink"],
+.lux-dialog-root .lux-btn-primary {
+  color: #ffffff !important;
+}
+
+.client-portal a.bg-white:not(.lux-btn-primary) *,
+.client-portal button.bg-white:not(.lux-btn-primary) *,
+.client-portal .lux-btn-primary *,
+.client-portal .tx-btn-primary *,
+.client-portal .btn-primary *,
+.client-portal a[class*="bg-[#171717]"] *,
+.client-portal button[class*="bg-[#171717]"] *,
+.lux-dialog-root .lux-btn-primary * {
+  color: inherit !important;
+}
+
+/* Hover keeps white text on the darkened background */
+.client-portal a.bg-white:not(.lux-btn-primary):hover,
+.client-portal button.bg-white:not(.lux-btn-primary):hover,
+.client-portal .lux-btn-primary:hover,
+.client-portal .tx-btn-primary:hover,
+.client-portal .btn-primary:hover,
+.client-portal a[class*="bg-[#171717]"]:hover,
+.client-portal button[class*="bg-[#171717]"]:hover {
+  color: #ffffff !important;
+  background: #363636 !important;
+}
+
+/* Secondary buttons: white surface, ink text, refined border */
+.client-portal .tx-btn-outline,
+.client-portal .lux-btn-ghost,
+.client-portal a[class*="border-white/"],
+.client-portal button[class*="border-white/"] {
+  background: #ffffff !important;
+  color: #171717 !important;
+  border-color: #e2ded6 !important;
+}
+
+.client-portal .tx-btn-outline *,
+.client-portal .lux-btn-ghost *,
+.client-portal a[class*="border-white/"] *,
+.client-portal button[class*="border-white/"] * {
+  color: inherit !important;
+}
+
+.client-portal .tx-btn-outline:hover,
+.client-portal .lux-btn-ghost:hover {
+  color: #171717 !important;
+  background: #f1efea !important;
+  border-color: #8b7355 !important;
+}
+
+/* Surfaces */
+.client-portal .bg-white\/5,
+.client-portal .bg-white\/10,
+.client-portal .bg-white\/\[0\.01\],
+.client-portal .bg-white\/\[0\.015\],
+.client-portal .bg-white\/\[0\.02\],
+.client-portal .bg-white\/\[0\.03\],
+.client-portal .bg-white\/\[0\.04\],
+.client-portal .bg-white\/\[0\.05\],
+.client-portal .bg-white\/\[0\.06\],
+.client-portal .bg-white\/\[0\.08\],
+.client-portal .bg-\[\#131A2B\],
+.client-portal .bg-\[\#171F33\],
+.client-portal .bg-\[\#0c0c0e\],
+.client-portal .bg-\[\#111827\],
+.lux-dialog-root .bg-white\/\[0\.02\],
+.lux-dialog-root .bg-white\/\[0\.03\],
+.lux-dialog-root .bg-\[\#131A2B\],
+.lux-dialog-root .bg-\[\#171F33\] {
+  background-color: #f9f8f5 !important;
+}
+
+/* Borders */
+.client-portal .border-white\/5,
+.client-portal .border-white\/10,
+.client-portal .border-white\/15,
+.client-portal .border-white\/20,
+.client-portal .border-white\/\[0\.04\],
+.client-portal .border-white\/\[0\.05\],
+.client-portal .border-white\/\[0\.06\],
+.client-portal .border-white\/\[0\.07\],
+.client-portal .border-white\/\[0\.08\],
+.client-portal .border-white\/\[0\.1\],
+.lux-dialog-root .border-white\/\[0\.06\],
+.lux-dialog-root .border-white\/\[0\.08\] {
+  border-color: #e2ded6 !important;
+}
+
+.client-portal .divide-white\/\[0\.06\] > :not([hidden]) ~ :not([hidden]) {
+  border-color: #e2ded6;
+}
+
+/* Legacy navy/zinc gradients → clean white surfaces */
+.client-portal .bg-gradient-to-br.from-\[\#171F33\]\/90,
+.client-portal .bg-gradient-to-br.from-zinc-700,
+.client-portal .bg-gradient-to-br.from-zinc-800,
+.client-portal .bg-gradient-to-br.from-violet-500 {
+  background: #ffffff !important;
+}
+
+/* Purple / indigo accents → TURELAX sand */
+.client-portal .text-violet-300,
+.client-portal .text-violet-400,
+.client-portal .text-indigo-300,
+.client-portal .text-indigo-400,
+.client-portal .text-purple-300,
+.client-portal .text-purple-400,
+.client-portal .hover\:text-violet-400:hover,
+.lux-dialog-root .text-violet-400,
+.lux-dialog-root .text-indigo-400 {
+  color: #8b7355 !important;
+}
+
+.client-portal .border-violet-500\/25,
+.client-portal .border-violet-500\/30,
+.client-portal .border-violet-500\/40,
+.client-portal .border-indigo-500\/25,
+.client-portal .border-indigo-500\/30,
+.client-portal .border-indigo-400\/30 {
+  border-color: rgba(191, 161, 123, 0.5) !important;
+}
+
+.client-portal .bg-violet-500\/10,
+.client-portal .bg-violet-500\/12,
+.client-portal .bg-violet-500\/15,
+.client-portal .bg-violet-500\/\[0\.07\],
+.client-portal .bg-violet-500\/\[0\.08\],
+.client-portal .bg-indigo-500\/5,
+.client-portal .bg-indigo-500\/10,
+.client-portal .bg-indigo-500\/15,
+.client-portal .bg-indigo-500\/\[0\.08\] {
+  background: rgba(191, 161, 123, 0.14) !important;
+}
+
+.client-portal .bg-violet-400,
+.client-portal .bg-violet-500,
+.client-portal .bg-indigo-400,
+.client-portal .bg-indigo-500 {
+  background: #bfa17b !important;
+}
+
+/* Remove legacy glow shadows */
+.client-portal [class*="shadow-[0_0_"],
+.client-portal [class*="shadow-[0_0_24px"],
+.lux-dialog-root [class*="shadow-[0_0_"] {
+  box-shadow: none !important;
+}
+
+/* Status badge tones — readable semantic colors on light surfaces */
+.client-portal .text-emerald-400,
+.client-portal .text-emerald-300,
+.lux-dialog-root .text-emerald-400 {
+  color: #166534 !important;
+}
+
+.client-portal .bg-emerald-500\/10,
+.client-portal .bg-emerald-500\/15,
+.client-portal .bg-emerald-500\/20 {
+  background: #e5f3e9 !important;
+}
+
+.client-portal .border-emerald-500\/30 {
+  border-color: rgba(22, 101, 52, 0.25) !important;
+}
+
+.client-portal .text-amber-400,
+.client-portal .text-amber-300 {
+  color: #92400e !important;
+}
+
+.client-portal .bg-amber-500\/10,
+.client-portal .bg-amber-500\/15 {
+  background: #fff2df !important;
+}
+
+.client-portal .border-amber-500\/25,
+.client-portal .border-amber-500\/30 {
+  border-color: rgba(146, 64, 14, 0.25) !important;
+}
+
+.client-portal .text-rose-400,
+.client-portal .text-rose-300 {
+  color: #991b1b !important;
+}
+
+.client-portal .bg-rose-500\/10,
+.client-portal .bg-rose-500\/15 {
+  background: #fce8e8 !important;
+}
+
+.client-portal .border-rose-500\/30 {
+  border-color: rgba(153, 27, 27, 0.25) !important;
+}
+
+.client-portal .text-blue-400,
+.client-portal .text-blue-300 {
+  color: #1e40af !important;
+}
+
+.client-portal .bg-blue-500\/10 {
+  background: #e8f0fa !important;
+}
+
+.client-portal .border-blue-500\/30 {
+  border-color: rgba(30, 64, 175, 0.25) !important;
+}
+
+.client-portal .text-orange-400,
+.client-portal .text-orange-300 {
+  color: #9a3412 !important;
+}
+
+.client-portal .bg-orange-500\/10 {
+  background: #fff2df !important;
+}
+
+.client-portal .text-cyan-400,
+.client-portal .text-cyan-300 {
+  color: #1e40af !important;
+}
+
+.client-portal .bg-cyan-500\/10 {
+  background: #e8f0fa !important;
+}
+
+/* Form controls inside the customer area & its dialogs — always readable */
+.client-portal input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+.client-portal textarea,
+.client-portal select,
+.lux-dialog-root input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+.lux-dialog-root textarea,
+.lux-dialog-root select {
+  background: #ffffff !important;
+  color: #171717 !important;
+  caret-color: #171717;
+  border-color: #d8d2c8 !important;
+}
+
+.client-portal input::placeholder,
+.client-portal textarea::placeholder,
+.lux-dialog-root input::placeholder,
+.lux-dialog-root textarea::placeholder {
+  color: #77736d !important;
+  opacity: 1;
+}
+
+.client-portal select option,
+.lux-dialog-root select option {
+  background: #ffffff;
+  color: #171717;
+}
+
+.client-portal input:focus,
+.client-portal textarea:focus,
+.client-portal select:focus,
+.lux-dialog-root input:focus,
+.lux-dialog-root textarea:focus,
+.lux-dialog-root select:focus {
+  border-color: #8b7355 !important;
+  box-shadow: 0 0 0 3px rgba(139, 115, 85, 0.15) !important;
+  outline: none;
+}
+
+/* Browser autofill must never hide typed text */
+.client-portal input:-webkit-autofill,
+.client-portal input:-webkit-autofill:hover,
+.client-portal input:-webkit-autofill:focus,
+.lux-dialog-root input:-webkit-autofill,
+.lux-dialog-root input:-webkit-autofill:hover,
+.lux-dialog-root input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #171717 !important;
+  -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+  caret-color: #171717;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Disabled controls stay understandable */
+.client-portal :disabled,
+.lux-dialog-root :disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Dialog panels are always light in the customer area */
+.lux-dialog-root .lux-dialog-panel {
+  background: #ffffff;
+  color: #171717;
+}
+
+.lux-dialog-root .lux-dialog-title {
+  color: #171717;
+}
+
+.lux-dialog-root .lux-dialog-desc {
+  color: #66645f;
+}
+
+.lux-dialog-root .lux-dialog-close {
+  border-color: #e2ded6;
+  color: #66645f;
+}
+
+.lux-dialog-root .lux-dialog-close:hover {
+  background: #f1efea;
+  color: #171717;
+}
+
+.lux-dialog-root .lux-dialog-check,
+.lux-dialog-root .lux-dialog-upload,
+.lux-dialog-root .lux-dialog-icon-btn {
+  border-color: #e2ded6;
+  background: #f9f8f5;
+  color: #66645f;
+}
+
+.lux-dialog-root .lux-dialog-footer {
+  border-top-color: #e2ded6;
+}

@@ -1,0 +1,88 @@
+# TURELAX — production composition (Docker Compose v2)
+#
+#   App:      http://localhost:3006  (health: GET /api/health)
+#   Database: MongoDB, independent "turelax" database (internal only)
+#   Cache:    Redis (used by lib/db/redis.ts — internal only)
+#
+# MongoDB and Redis are NOT published to the host: administration happens
+# through the app, and database export/restore runs via `docker exec` on the
+# turelax-mongo container (see scripts/export-database.sh / import-database.sh).
+#
+# Commands:
+#   JWT_SECRET=<long-random> docker compose up -d --build
+#   docker compose logs -f app
+#   curl -s http://localhost:3006/api/health
+
+services:
+  app:
+    build: .
+    image: turelax-app
+    container_name: turelax-app
+    ports:
+      - "3006:3006"
+    environment:
+      - NODE_ENV=production
+      - PORT=3006
+      - HOSTNAME=0.0.0.0
+      - MONGODB_URI=mongodb://turelax-mongo:27017/turelax
+      - REDIS_URL=redis://turelax-redis:6379
+      - NEXT_PUBLIC_APP_URL=${NEXT_PUBLIC_APP_URL:-https://turelax.store}
+      # JWT_SECRET is mandatory — no insecure fallback.
+      - JWT_SECRET=${JWT_SECRET:?JWT_SECRET is required (generate a long random value)}
+    volumes:
+      # Persistent runtime uploads (admin catalogue uploads).
+      - turelax-uploads:/app/public/uploads/turelax
+    depends_on:
+      mongo:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3006/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+    restart: unless-stopped
+    networks:
+      - turelax-network
+
+  mongo:
+    image: mongo:7
+    container_name: turelax-mongo
+    volumes:
+      - turelax-mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
+    restart: unless-stopped
+    networks:
+      - turelax-network
+
+  redis:
+    image: redis:7-alpine
+    container_name: turelax-redis
+    volumes:
+      - turelax-redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    restart: unless-stopped
+    networks:
+      - turelax-network
+
+volumes:
+  turelax-mongo-data:
+  turelax-redis-data:
+  turelax-uploads:
+
+networks:
+  turelax-network:
+    name: turelax-network
+    driver: bridge
